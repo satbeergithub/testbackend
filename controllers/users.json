@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Amit Sharma",
+    "age": 25,
+    "city": "Delhi",
+    "isActive": true,
+    "salary": 55000,
+    "hobbies": ["Cricket", "Music", "Coding"],
+    "skills": ["JavaScript", "Node.js", "MongoDB"]
+  },
+  {
+    "name": "Neha Verma",
+    "age": 29,
+    "city": "Mumbai",
+    "isActive": false,
+    "salary": 72000,
+    "hobbies": ["Reading", "Dancing", "Traveling"],
+    "skills": ["Python", "Django", "React"]
+  },
+  {
+    "name": "Rohit Kumar",
+    "age": 35,
+    "city": "Pune",
+    "isActive": true,
+    "salary": 90000,
+    "hobbies": ["Fitness", "Gaming"],
+    "skills": ["Java", "Spring Boot", "SQL"]
+  },
+  {
+    "name": "Priya Singh",
+    "age": 22,
+    "city": "Delhi",
+    "isActive": true,
+    "salary": 45000,
+    "hobbies": ["Cooking", "Music", "Yoga"],
+    "skills": ["HTML", "CSS", "JavaScript"]
+  },
+  {
+    "name": "Rahul Mehta",
+    "age": 28,
+    "city": "Bangalore",
+    "isActive": false,
+    "salary": 65000,
+    "hobbies": ["Photography", "Traveling"],
+    "skills": ["React", "Next.js", "TypeScript"]
+  },
+  {
+    "name": "Simran Kaur",
+    "age": 32,
+    "city": "Chandigarh",
+    "isActive": true,
+    "salary": 80000,
+    "hobbies": ["Music", "Painting", "Writing"],
+    "skills": ["C++", "DSA", "System Design"]
+  },
+  {
+    "name": "Karan Gupta",
+    "age": 26,
+    "city": "Delhi",
+    "isActive": false,
+    "salary": 50000,
+    "hobbies": ["Movies", "Cricket"],
+    "skills": ["PHP", "Laravel", "MySQL"]
+  },
+  {
+    "name": "Anjali Nair",
+    "age": 24,
+    "city": "Kochi",
+    "isActive": true,
+    "salary": 48000,
+    "hobbies": ["Singing", "Reading"],
+    "skills": ["Python", "Flask", "SQLAlchemy"]
+  },
+  {
+    "name": "Siddharth Joshi",
+    "age": 30,
+    "city": "Hyderabad",
+    "isActive": true,
+    "salary": 75000,
+    "hobbies": ["Running", "Cycling"],
+    "skills": ["Go", "Docker", "Kubernetes"]
+  },
+  {
+    "name": "Divya Patel",
+    "age": 27,
+    "city": "Ahmedabad",
+    "isActive": false,
+    "salary": 58000,
+    "hobbies": ["Cooking", "Yoga"],
+    "skills": ["React", "Redux", "Node.js"]
+  }
+]
