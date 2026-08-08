@@ -6,7 +6,7 @@ const port = 5000;
 
 async function main() {
   await mongoose.connect(
-    "mongodb+srv://satbeergautam144:uOJpi5pedPaz4Bhu@cluster0.a7b6laa.mongodb.net/testdb",
+    "mongodb+srv://satbeergautam144:LwteHKX9HEO0XDT6@cluster0.a7b6laa.mongodb.net/testdb",
     {
       useNewUrlParser: true,
       useUnifiedTopology: true,
