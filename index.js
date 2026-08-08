@@ -1,6 +1,10 @@
 import mongoose from "mongoose";
 import express from "express";
 import getUserFn from "./controllers/getUser.js";
+import dotenv from "dotenv";
+
+dotenv.config();
+
 const app = express();
 const port = process.env.PORT
 const connectionString = process.env.MONGO_URI
