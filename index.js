@@ -2,11 +2,13 @@ import mongoose from "mongoose";
 import express from "express";
 import getUserFn from "./controllers/getUser.js";
 const app = express();
-const port = 5000;
-
+const port = process.env.PORT
+const connectionString = process.env.MONGO_URI
+console.log(port)
+console.log(connectionString)
 async function main() {
   await mongoose.connect(
-    "mongodb+srv://satbeergautam144:LwteHKX9HEO0XDT6@cluster0.a7b6laa.mongodb.net/testdb",
+     connectionString,
     {
       useNewUrlParser: true,
       useUnifiedTopology: true,
